@@ -1,6 +1,6 @@
 // Dibuat tools/web_rilis.py. Versi = hash isi semua berkas; berubah setiap rilis.
 'use strict';
-const VERSI = '9541ab2c3cdde63d';
+const VERSI = '0cbbe05c908d146f';
 const CACHE = 'autotrip-' + VERSI;
 const BERKAS = [
 "./",
